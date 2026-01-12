@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  Instagram
-//
-//  Created by Ajay Negi on 12/01/26.
-//
-
 import SwiftUI
 
 struct ContentView: View {
